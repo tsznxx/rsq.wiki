@@ -20,7 +20,7 @@ Current well-known RNA structure profiling technologies include:
 
 <table align=center><tr><td><font size=5>A demo figure for PARS technology</font></tr></td>
 <tr><td>
-[[Image:AMIfv94TZjFSEwMCNJH1o0d_xhgE03CKb7nNAETvrkBg8xdoMNhvmZAm_peLhJoAOURxqbtixc2H7FqMFOLv4cgcvt3NdWVX1sT0UYoBtborpQ6F29QUnEarD6S-ZRhq2Ew6GMQRVBv4gsBYzS4eW98o3KF8VWIhfw;size=600]]
+[[]]
 </td></tr></table>
 
 ## RSQ Analysis Logic
