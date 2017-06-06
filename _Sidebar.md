@@ -11,7 +11,7 @@
 
 **Data processing**
 
-- [Reads processing](prep)
+- [Preprocessing](prep)
 - [FastD generation](transgroup)
   - [Group transcripts](transgroup#topic-1-group-transcripts)
   - [Merge replicates](transgroup#topic-2-merge-replicates)
