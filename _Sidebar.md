@@ -2,10 +2,10 @@
 
 **Installation**
 
-- [Contents & copyrights](install#CONTENTS)
+- [Contents & copyrights](install#contents-and-copyrights)
 - [Prerequisites](install#prerequisites)
 - [Install RSQ](install#general-install-instructions)
-- [Optional tools](install#INSTALLOTHERS) 
+- [Optional tools](install#install-optional-rna-prediction-tools) 
 
 **Data processing**
 
