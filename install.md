@@ -19,7 +19,7 @@ use. Commercial users should contact yfwang0405ATgmail.com.
 ## GENERAL INSTALL INSTRUCTIONS
 
 1. Install from Python Package Index (https://pypi.python.org)
-   <pre><code>>easy_install --prefix=$HOME/local rsq</code></pre>
+<pre><code>>easy_install --prefix=$HOME/local rsq</code></pre>
 
 2. Install from source file
 <pre><code>>easy_install --editable  --build-directory package_source/ rsq
