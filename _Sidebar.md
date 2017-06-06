@@ -29,18 +29,6 @@
 
 - [Readers](readers)
 
-**Examples**
-
-- [Simple](simple)
-- [Isoform](isoform)
-- [Advanced](advance)
-
-**Algorithm**
-
-- [Boltzmann sampling](Boltzsamp)
-- [EM](EM)
-
-**Utils**
 
 
 
