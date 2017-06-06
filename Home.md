@@ -34,8 +34,3 @@ Current well-known RNA structure profiling technologies include:
 [[Image:AMIfv96Aty35RJ6-xaGPfKX8TfUgk6SQOps8HtDD1yzOVzmt2kK1SDn3rJgpde3TBJmAGMa9tyonzNBjGZOBErN2fvnQ8e15HqAJqbjivnD1tStCr0dmVb2soXl6xHBUvQTbBypo20pvIHk9KWajBo5_yEzomAXPYQ;size=600]]
 </td></tr></table>
 
-
-
-<div class="footer">
-    &copy; 2013, Yunfei Wang (yfwang0405ATgmail.com), The University of Texas at Dallas
-</div>
