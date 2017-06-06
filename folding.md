@@ -26,7 +26,11 @@ UUGAGGUGCCGCUGUUGCUGCUCGUGUUAAAUCUAGAACCGUAGCCAGACAUGGGACUGGAGGACGAGCAAAAGAUGCUU
 - 1000 structures are sampled from a Boltzmann weighted ensemble. 
 - Constraints are applied while sampling.
 - Centroids are taken as candidate structures.
-<table align=center valign=center><tr><td><font size=4>Sfold: Visualization of Boltzmann-weighted ensemble</font></td></tr><tr><td><img src="http://rnajournal.cshlp.org/content/11/8/1157/F1.large.jpg" height=50% width=50%></td></tr><tr><td>Ding, Y., et al. (2005). "RNA secondary structure prediction by centroids in a Boltzmann weighted ensemble." RNA 11(8): 1157-1166.</td></tr></table>
+
+| Sfold: Visualization of Boltzmann-weighted ensemble |
+|:---------------------------------------------------:|
+|<img src="https://github.com/tsznxx/imgs/blob/master/rsq/F1.large.jpg" width="400">|
+|Ding, Y., et al. (2005). "RNA secondary structure prediction by centroids in a Boltzmann weighted ensemble." RNA 11(8): 1157-1166.|
 
 - Usage:
 <pre><code>usage: rsq fold [-h] -i sce_genes.fc [-p 10] [-n 1000] [-w ./workdir] [-k]
