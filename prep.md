@@ -45,7 +45,3 @@ An alternative way to generate a chromosome sizes file is using UCSC executable 
 - The upstream -1 position is the recognition site.
 - Multiple BAM files are accepted. BigWig files will be created for each BAM file.
 <pre><code>&gt;wProfileExtraction.py --input GM12878_S1.bam GM12878_V1.bam --anno hg19_RefSeq_clean.genepred --chrsizes hg19.fa.fai --shift -1</code></pre>
-
-<div class="footer">
-    &copy; 2013, Yunfei Wang (yfwang0405ATgmail.com), The University of Texas at Dallas
-</div>
