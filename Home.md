@@ -18,10 +18,8 @@ Current well-known RNA structure profiling technologies include:
 - Frag-Seq
 - <i>et. al.</i>
 
-<table align=center><tr><td><font size=5>A demo figure for PARS technology</font></tr></td>
-<tr><td>
-[[]]
-</td></tr></table>
+[[https://github.com/tsznxx/imgs/blob/master/rsq/home1.png]]
+
 
 ## RSQ Analysis Logic
 
@@ -30,7 +28,6 @@ Current well-known RNA structure profiling technologies include:
 - Gene transcription dynamics: Alternative splicing, Dynamic usage of promoters
 - RNA conformation dynamics: RNA form multiple conformations in cell
 
-<table align=center><tr><td>
-[[Image:AMIfv96Aty35RJ6-xaGPfKX8TfUgk6SQOps8HtDD1yzOVzmt2kK1SDn3rJgpde3TBJmAGMa9tyonzNBjGZOBErN2fvnQ8e15HqAJqbjivnD1tStCr0dmVb2soXl6xHBUvQTbBypo20pvIHk9KWajBo5_yEzomAXPYQ;size=600]]
-</td></tr></table>
+[[https://github.com/tsznxx/imgs/blob/master/rsq/home2.png]]
+
 
