@@ -94,5 +94,5 @@ Draw figures for the predicted secondary structures
 <pre><code>>rsq draw -i demo.fs -s demo</code></pre>
 
 Output:
-<img src="https://github.com/tsznxx/imgs/blob/master/rsq/rsqs1.png" width="400" height="400">
-<img src="https://github.com/tsznxx/imgs/blob/master/rsq/rsqs2.png" width="400" height="400">
+<img src="https://github.com/tsznxx/imgs/blob/master/rsq/home1.png" width="400" height="400">
+<img src="https://github.com/tsznxx/imgs/blob/master/rsq/home2.png" width="400" height="400">
