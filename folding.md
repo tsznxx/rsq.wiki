@@ -29,7 +29,7 @@ UUGAGGUGCCGCUGUUGCUGCUCGUGUUAAAUCUAGAACCGUAGCCAGACAUGGGACUGGAGGACGAGCAAAAGAUGCUU
 
 | Sfold: Visualization of Boltzmann-weighted ensemble |
 |:---------------------------------------------------:|
-|<img src="https://github.com/tsznxx/imgs/blob/master/rsq/F1.large.jpg" width="400">|
+|<img src="https://github.com/tsznxx/imgs/blob/master/rsq/F1.large.jpg" width="500">|
 |Ding, Y., et al. (2005). "RNA secondary structure prediction by centroids in a Boltzmann weighted ensemble." RNA 11(8): 1157-1166.|
 
 - Usage:
