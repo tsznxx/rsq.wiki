@@ -86,4 +86,13 @@ Use any of the following options to get a help message: -h -H --help</pre>
 Then call it in python with RSQ package:
 <pre><code>&gt;&gt;&gt;rsq.Predictor.Fold(fc,37) # fc is the constrained sequence in FastC format.</code></pre>
 Using multiple software to generate conformation set.
-<pre><code>&gt;&gt;&gt;rsq.Predictor.FoldMerge(fc,37,0,['RNAStructure','sfold'])
+<pre><code>&gt;&gt;&gt;rsq.Predictor.FoldMerge(fc,37,0,['RNAStructure','sfold'])</code></pre>
+
+## **Visualization of RNA secondary structures**
+
+Draw figures for the predicted secondary structures
+<pre><code>>rsq draw -i demo.fs -s demo</code></pre>
+
+Output:
+<img src="https://github.com/tsznxx/imgs/blob/master/rsq/rsqs1.png" width="400" height="400">
+<img src="https://github.com/tsznxx/imgs/blob/master/rsq/rsqs2.png" width="400" height="400">
