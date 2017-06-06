@@ -1,3 +1,5 @@
+[[https://github.com/tsznxx/imgs/blob/master/rsq/rsqlogo.png]]
+
 ## [RSQ](https://github.com/tsznxx/rsq/wiki)
 
 **Installation**
