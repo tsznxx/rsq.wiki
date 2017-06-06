@@ -63,23 +63,21 @@ dependency rsq,ngslib</code></pre>
 - RSQ has wrappers for many other RNA structure prediction software including RNAFold, RNAStructure, mFold, UNAFOld, pknots, pknotsRG and ipknot.
 - Currently supported tools are listed. More will become available.
 
-<table align=center BORDER="1" CELLPADDING="5" CELLSPACING="2" BORDERCOLOR="00FFFF">
-   <tr><td><b>Structure prediction tools</b></td><td><b>Function</b></td></tr>
-   <tr><td><a herf=http://sfold.wadsworth.org/License_info.html>Sfold-2.2</a></td><td>rsq.Predictor.sfold(fc,T=37.,threshold=0,**kwargs)</td></tr>
-   <tr><td><a herf=http://www.tbi.univie.ac.at/RNA/>ViennaRNA-1.8.4</a></td><td>rsq.Predictor.RNAfold(fc,T=37.,threshold=0,**kwargs)</td></tr>
-   <tr><td><a herf=http://rna.urmc.rochester.edu/RNAstructure.html>RNAStructure-5.6</a></td><td>rsq.Predictor.Fold(fc,T=37.,threshold=0,**kwargs)</td></tr>
-   <tr><td><a herf=http://mfold.rna.albany.edu/?q=mfold>Mfold-3.6</a></td><td>rsq.Predictor.mfold(fc,T=37.,threshold=0,**kwargs)</td></tr>
-   <tr><td><a herf=http://mfold.rna.albany.edu/>UNAFold-3.8</a></td><td>rsq.Predictor.UNAFold(fc,T=37.,threshold=0,**kwargs)</td></tr>
-   <tr><td><a herf=http://bibiserv.techfak.uni-bielefeld.de/download/tools/pknotsrg.html>pknotsRG-1.3</a></td><td>rsq.Predictor.pknotsRG(fc,T=37.,threshold=0,**kwargs)</td></tr>
-   <tr><td><a herf=http://selab.janelia.org/software/pknots/pknots.tar.gz>pknots-1.08</a></td><td>rsq.Predictor.pknots(fc,T=37.,threshold=0,**kwargs)</td></tr>
-</table>
+
+| Structure prediction tools | Function to call |
+|:---------------------------|:-----------------|
+|[Sfold-2.2](http://sfold.wadsworth.org/License_info.html)|rsq.Predictor.sfold(fc,T=37.,threshold=0,**kwargs)|
+|[ViennaRNA-1.8.4](http://www.tbi.univie.ac.at/RNA/>ViennaRNA-1.8.4)|rsq.Predictor.RNAfold(fc,T=37.,threshold=0,**kwargs)|
+|[RNAStructure-5.6](http://rna.urmc.rochester.edu/RNAstructure.html)|rsq.Predictor.Fold(fc,T=37.,threshold=0,**kwargs)|
+|[Mfold-3.6](http://mfold.rna.albany.edu/?q=mfold)|rsq.Predictor.mfold(fc,T=37.,threshold=0,**kwargs)|
+|[UNAFold-3.8](http://mfold.rna.albany.edu)|rsq.Predictor.UNAFold(fc,T=37.,threshold=0,**kwargs)|
+|[pknotsRG-1.3](http://bibiserv.techfak.uni-bielefeld.de/download/tools/pknotsrg.html)|rsq.Predictor.pknotsRG(fc,T=37.,threshold=0,**kwargs)|
+|[pknots-1.08](http://selab.janelia.org/software/pknots/pknots.tar.gz)|rsq.Predictor.pknots(fc,T=37.,threshold=0,**kwargs)|
 
 - Users are responsible to apply for permission, download and install these tools.
 - To use these programs in RSQ package, users should put the executables into a $PATH included directory, such as $HOME/bin or $HOME/local/bin.
 
-
-
-- Example, install RNAStructructure software, make sure the 'Fold' binary is callable anywhere.
+- For example, in order to call RNAStructure tool, install RNAStructructure software first. Then make sure the 'Fold' binary is callable anywhere.
 <pre><code>&gt;Fold</code></pre>
 Output:
 <pre>Incorrect number of required parameters given.
