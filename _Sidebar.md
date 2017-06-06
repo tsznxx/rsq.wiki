@@ -1,4 +1,4 @@
-## [RSQ](Welcome)
+## [RSQ](https://github.com/tsznxx/rsq/wiki)
 
 **Installation**
 
