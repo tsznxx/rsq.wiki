@@ -1,4 +1,3 @@
-<div class="section" id="CONTENTS">
 
 ## CONTENTS AND COPYRIGHT
 This package is used for manipulating genome annotation and sequence files, such as Bed, GenePred, BAM,<br>
@@ -7,9 +6,7 @@ This package uses the Vienna RNA Package lib and H directories (external/RNAlib/
 libs (external/RNAlib/plot), and users should read the COPYING or ReadMe.txt files inside and behave<br>
 accordingly. All files are copyrighted, but license is hereby granted for personal, academic and non-profit<br>
 use. Commercial users should contact yfwang0405ATgmail.com.
-</div>
 
-<div class="section" id="PREREQUISITES">
 
 ## PREREQUISITES
 1. python 2.6 or 2.7
@@ -18,10 +15,6 @@ use. Commercial users should contact yfwang0405ATgmail.com.
 4. argparse if Python version is2.6 (automatically installed)
 5. ngslib >= 1.1.10 for NGS data processing (automatically installed)
 6. sfold 2.2 stand-alone executable (http://sfold.wadsworth.org/License_info.html)
-</div>
-
-
-<div class="section" id="INSTRUCTIONS">
 
 ## GENERAL INSTALL INSTRUCTIONS
 
@@ -60,9 +53,6 @@ Sub commands:
   draw        Draw RNA secondary structures.
   fitness     Fitness between sequencing depth (FastD) and structure (FastS).<br>
 dependency rsq, ngslib</pre>
-</div>
-
-<div class="section" id="INSTALLOTHERS">
 
 # INSTALL OPTIONAL RNA PREDICTION TOOLS
 
@@ -77,7 +67,4 @@ Output:
 <pre><code>fs = RSQ.Predictors.RNAfold(fc,37.0) # fc is FastC input, 37 is folding temperature</code></pre>
 - Users can call multiple prediction tools with MergeFold function. The output will be merged.
 <pre><code>fs = RSQ.Predictors.MergeFold(fc,37.,0,['RNAfold','RNAStructure','mfold'])
-</div>
-<div class="footer">
-    &copy; 2013, Yunfei Wang (yfwang0405ATgmail.com), The University of Texas at Dallas
-</div>
+
