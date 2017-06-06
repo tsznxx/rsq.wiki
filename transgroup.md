@@ -50,12 +50,14 @@ dependency rsq,ngslib
 
 ### Example:
 
-- <pre><code>> ./rsq genFastD -a hg19_RefSeq_clean.genepred.gz -g ~/Data/genomes/hg19/hg19.fa -i test.bed \\
--S test_S1_rep1 test_S2_rep2 -D test_V1_rep1 test_V1_rep2 -wS 0.7 0.8 -wV 0.6 0.9 -m extend -d 5 -l 3000 -o test.fd</code></pre>
+<pre><code>>./rsq genFastD -a hg19_RefSeq_clean.genepred.gz -g ~/Data/genomes/hg19/hg19.fa -i test.bed \
+    -S test_S1_rep1 test_S2_rep2 -D test_V1_rep1 test_V1_rep2 -wS 0.7 0.8 -wV 0.6 0.9 \
+    -m extend -d 5 -l 3000 -o test.fd</code></pre>
+
 
 ### Output：
 
-- <pre>Open genome and BigWig files ...
+<pre>Open genome and BigWig files ...
 Generating FastD file ...
 A total of 1 Bed regions are processed.
 0 item(s) failed to pass depth (>=5) filter.
