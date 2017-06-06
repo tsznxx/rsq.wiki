@@ -1,46 +1,50 @@
-<table align=center><tr><td>[[Image:AMIfv97E8QFEHJR0WD8LK5_z19ZxJy9KQ8eJuuhvADu_8Hp7WtWDd6qJABidpP531MZIGODzLZD7VDtc3iUmhOFywQL24bIgJyK42dhVGbo14mW33OZjIFBdWOV6UW3bQZtN9LBE62gV-Js-LOQtKecHMmTkoJGpZA;size=500]]
-</td></tr></table>
+## [RSQ](Welcome)
 
-## [RSQ Home](Welcome)
-<pre>
-<b>Installation</b>
-  [Contents & copyrights](install#CONTENTS)
-  [Prerequisites](install#PREREQUISITES)
-  [Install RSQ](install#INSTRUCTIONS)
-  [Optional tools](install#INSTALLOTHERS) 
+**Installation**
 
-<b>Data processing</b>
-  [Reads processing](prep)
-  [FastD generation](transgroup)
-     [Group transcripts](transgroup#TRANSGROUP)
-     [Merge replicates](transgroup#FASTDMERGE)
-  [FastC generation](inferconsts)
-  [FastS generation](folding)
-  [Quantification](quant)
-  [RNA accessibility](racc)
+- [Contents & copyrights](install#CONTENTS)
+- [Prerequisites](install#PREREQUISITES)
+- [Install RSQ](install#INSTRUCTIONS)
+- [Optional tools](install#INSTALLOTHERS) 
 
-<b>Data format</b>
-  [RSQ formats](mformat)
-  [Other formats](oformat)
+**Data processing**
 
-<b>IO</b>
-  [Readers](readers)
+- [Reads processing](prep)
+- [FastD generation](transgroup)
+  - [Group transcripts](transgroup#TRANSGROUP)
+  - [Merge replicates](transgroup#FASTDMERGE)
+- [FastC generation](inferconsts)
+- [FastS generation](folding)
+- [Quantification](quant)
+- [RNA accessibility](racc)
 
-<b>Examples</b>
-  [Simple](simple)
-  [Isoform](isoform)
-  [Advanced](advance)
+**Data format**
 
-<b>Algorithm</b>
-  [Boltzmann sampling](Boltzsamp)
-  [EM](EM)
+- [RSQ formats](mformat)
+- [Other formats](oformat)
 
-<b>Utils</b>
+**IO**
+
+- [Readers](readers)
+
+**Examples**
+
+- [Simple](simple)
+- [Isoform](isoform)
+- [Advanced](advance)
+
+**Algorithm**
+
+- [Boltzmann sampling](Boltzsamp)
+- [EM](EM)
+
+**Utils**
 
 
 
 ## Friend Links
-<pre>
+
 [Bam2X](http://bam2xwiki.appspot.com)
-[NGSLib](https://ngslib.appspot.com)
-</pre>
+
+[NGSLib](https://github.com/tsznxx/ngslib/wiki)
+
