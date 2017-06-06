@@ -4,7 +4,7 @@
 
 - [Contents & copyrights](install#CONTENTS)
 - [Prerequisites](install#prerequisites)
-- [Install RSQ](install#instructions)
+- [Install RSQ](install#general-install-instructions)
 - [Optional tools](install#INSTALLOTHERS) 
 
 **Data processing**
