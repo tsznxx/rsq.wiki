@@ -11,8 +11,8 @@
 
 - [Reads processing](prep)
 - [FastD generation](transgroup)
-  - [Group transcripts](transgroup#TRANSGROUP)
-  - [Merge replicates](transgroup#FASTDMERGE)
+  - [Group transcripts](transgroup#topic-1-group-transcripts)
+  - [Merge replicates](transgroup#topic-2-merge-replicates)
 - [FastC generation](inferconsts)
 - [FastS generation](folding)
 - [Quantification](quant)
