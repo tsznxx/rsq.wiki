@@ -63,9 +63,6 @@ A total of 1 Bed regions are processed.
 Finally 9 item(s) were written into test.fd
 Gene groups were written into test.grp.</pre>
 
-
-<div class="section" id="TRANSGROUP">
-
 ## **Topic 1: Group Transcripts**
 
 Multiple transcript can be transcribed from a genomic locus. Possible reasons are:
@@ -85,8 +82,7 @@ When RNA structure profiling technologies capture conformation information from 
 4. Signals in the extended region will be re-distributed among all transcripts in the group.
 
 An example for HSPD1 gene locus. The highlighted region is the query BED region.
-
-<table align=center><tr><td>[[Image:AMIfv95LjGNfftZ1t_afp_XOJlKeF79JuRZqrauoLJdae5qVBXQlc-VzafJU58HDFCR86E98cxaTOfw-RmQQzXjKpIiLhd6jq896XgE4BFbqPKAfkdrrlaverxFYOsRdarpWrPK7tTap1kU7kfR_wFlaImQTQGkyCg;size=1000]]</td></tr></table>
+[[https://github.com/tsznxx/imgs/blob/master/rsq/transgroup1.jpg]]
 
 
 ### Strategy 2: Truncated grouping.
@@ -96,10 +92,7 @@ An example for HSPD1 gene locus. The highlighted region is the query BED region.
 3. Signals in the region will be re-distributed among all transcripts in the group.
 
 An example for HSPD1 gene locus.
-<table align=center><tr><td>[[Image:AMIfv97tnUuBQK7XYhD58DrEO8SEJ0Oeod63jEGB4lYhvpV9LsJbMocPCymGo5e5ALfqVV3C8QrzMLMi8_66b14LZtKIra6Gs243nfnZpyxYC6X4QhBzt4Jz8rjYWNCYEOah36ul8UrGTSbXYcwGoGMco9l3LPFsBg;size=1000]]</td></tr></table>
-</div>
-
-<div class="section" id="FASTDMERGE">
+[[https://github.com/tsznxx/imgs/blob/master/rsq/transgroup2.jpg]]
 
 ## **Topic 2: Merge replicates**
 
@@ -129,4 +122,3 @@ An example for HSPD1 gene locus.
 
 - wS = [0.793, 0.765]
 - wD = [0.697, 0.687]
-</div>
